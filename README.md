@@ -23,5 +23,5 @@ Salesforce, LeadSquared, Genysis CRM, MIS reporting, Python and TypeScript proje
 
 ## Contact
 
-- LinkedIn: https://www.linkedin.com/in/deepak-kumar-07b233316
+- LinkedIn: https://www.linkedin.com/in/d4deepaksah
 - Based in Jaipur, India. Open to remote roles and relocation.
